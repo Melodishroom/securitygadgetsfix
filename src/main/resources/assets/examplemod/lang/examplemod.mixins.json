@@ -1,7 +1,0 @@
-{
-  "required": true,
-  "package": "com.example.examplemod",
-  "compatibilityLevel": "JAVA_21",
-  "client": ["HologramColorMixin"],
-  "injectors": { "defaultRequire": 1 }
-}
